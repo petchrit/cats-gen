@@ -1,7 +1,7 @@
 #pragma once
 
-#include "allele.h"
 #include <utility>
+#include "allele.h"
 
 struct FurColorGenotype
 {
