@@ -2,8 +2,8 @@
 
 enum class Sex
 {
-  Male,
-  Female
+  Male,  // pole
+  Female // hole
 };
 
 enum class ColorAllele
